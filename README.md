@@ -13,7 +13,9 @@ formulario para que la persona deje sus datos y Ernesto la llame.
 | `index.html` | La página principal. Todo (diseño, textos, estilos) está en este único archivo. |
 | `privacidad.html` | Aviso de privacidad, enlazado desde el pie de página. |
 | `logo.png` | ✅ El monograma dorado GB, en el encabezado. |
-| `ernesto.jpg` | ✅ Su foto, solo en la sección "Mucho gusto, soy Ernesto". |
+| `ernesto-recorte.webp` | Su foto real (recortada del video 2), en la portada. |
+| `video-ernesto.mp4` y `video-portada.jpg` | Su video y la imagen de entrada, en "Mucho gusto, soy Ernesto". |
+| `ernesto.jpg` | La foto anterior. La página ya no la usa. |
 
 No hay que instalar nada. Se abre con doble clic o se sube a cualquier servidor.
 
@@ -30,13 +32,8 @@ Ya están puestas. Se copiaron de
   El archivo trae fondo blanco, por eso el logo va dentro de una **chapa blanca
   redondeada** en el encabezado azul. Se ve intencional y funciona igual de bien si
   algún día consigue una versión con fondo transparente.
-- **`ernesto.jpg`** — 1024×1024 px, 139 KB. Aparece **solo** en la sección
-  "Mucho gusto, soy Ernesto", con marco dorado.
-
-Si quiere cambiar cualquiera de las dos, simplemente reemplace el archivo respetando
-el mismo nombre. El código tiene un respaldo automático: si un archivo se borra o se
-renombra, la página **no se rompe** — muestra el monograma dibujado en código o las
-iniciales "ES".
+- **`ernesto-recorte.webp`** — su foto sin fondo, sacada de `video2.mov`. Si algún día
+  tiene una foto real de estudio o de trabajo, se puede reemplazar.
 
 ---
 
@@ -55,9 +52,8 @@ iniciales "ES".
 1. **Pruebe el formulario usted mismo** — llénelo en el sitio publicado con sus propios
    datos y confirme que le llega el correo. Revise también la carpeta de spam la primera
    vez.
-2. **Las cifras de la franja dorada** — dice "+10 años ayudando a la comunidad".
-   Ponga su número real. No invente cifras.
-3. **Su horario real** — está en el pie de página.
+2. **Años de experiencia y horario** — se quitaron de la página porque no estaban
+   confirmados. Si quiere mostrarlos, dé el número real y el horario real. No invente cifras.
 
 Ya está puesto: el número de licencia **20161875** (en "Mucho gusto, soy Ernesto" y en
 el pie de página).

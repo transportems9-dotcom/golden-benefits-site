@@ -13,7 +13,7 @@ formulario para que la persona deje sus datos y Ernesto la llame.
 | `index.html` | La página principal. Todo (diseño, textos, estilos) está en este único archivo. |
 | `privacidad.html` | Aviso de privacidad, enlazado desde el pie de página. |
 | `logo.png` | ✅ El monograma dorado GB, en el encabezado. |
-| `ernesto-recorte.webp` | Su foto real (recortada del video 2), en la portada. |
+| `ernesto-retrato.jpg` | Su foto real (tomada del video 2), enmarcada en la portada. |
 | `video-ernesto.mp4` y `video-portada.jpg` | Su video y la imagen de entrada, en "Mucho gusto, soy Ernesto". |
 | `ernesto.jpg` | La foto anterior. La página ya no la usa. |
 
@@ -32,7 +32,7 @@ Ya están puestas. Se copiaron de
   El archivo trae fondo blanco, por eso el logo va dentro de una **chapa blanca
   redondeada** en el encabezado azul. Se ve intencional y funciona igual de bien si
   algún día consigue una versión con fondo transparente.
-- **`ernesto-recorte.webp`** — su foto sin fondo, sacada de `video2.mov`. Si algún día
+- **`ernesto-retrato.jpg`** — 720×800 px, sacada de `video2.mov`, con el fondo suavizado. Si algún día
   tiene una foto real de estudio o de trabajo, se puede reemplazar.
 
 ---

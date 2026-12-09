@@ -278,6 +278,8 @@ details p{padding-bottom:6px}
         <p class="letra">Sus datos son solo para comunicarme con usted. No los vendo ni los comparto.
           Al enviar autoriza que un agente de seguros con licencia se comunique con usted
           por teléfono, mensaje de texto o correo electrónico.</p>
+        <!-- De qué anuncio vino la persona. Se llena solo y llega en el correo. -->
+        <input type="hidden" name="anuncio" value="sin anuncio">
       </form>
     </div>
   </div>
@@ -473,6 +475,19 @@ details p{padding-bottom:6px}
   (function(){
     var form = document.getElementById('formulario');
     if (!form) return;
+
+    // Cada anuncio enlaza con ?utm_content=codigo. Meta ya no recibe los leads,
+    // así que este campo es lo que dice qué anuncio trajo a cada persona.
+    (function(){
+      var parametros = new URLSearchParams(window.location.search);
+      var anuncio = (parametros.get('utm_content') || '').replace(/[^\w .\-]/g, '').slice(0, 80);
+      if (!anuncio && parametros.get('fbclid')) anuncio = 'facebook sin codigo';
+      try {
+        if (anuncio) sessionStorage.setItem('anuncio', anuncio);
+        else anuncio = sessionStorage.getItem('anuncio') || '';
+      } catch (e) {}
+      if (anuncio) form.querySelector('input[name="anuncio"]').value = anuncio;
+    })();
 
     // El teléfono debe traer sus 10 números (se acepta un 1 por delante).
     var telefono = form.querySelector('input[name="telefono"]');

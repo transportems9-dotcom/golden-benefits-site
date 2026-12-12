@@ -6,93 +6,145 @@
 <title>Gracias | Golden Benefits</title>
 <meta name="description" content="Recibimos su solicitud. Un agente con licencia le llamará pronto.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0f2a4a">
+<meta name="theme-color" content="#ffc627">
 <link rel="canonical" href="https://www.golden-benefits.com/gracias.html">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --azul:#0f2a4a; --oro-claro:#f0c95c; --crema:#fdfaf3;
-  --texto:#17212e; --texto-suave:#4a5a6e; --verde:#1d6b45;
-}
+:root{--tinta:#0f2a4a; --sol:#ffc627; --blanco:#fff; --gris:#3d4f66}
 *,*::before,*::after{box-sizing:border-box}
-body{
-  margin:0; min-height:100vh;
-  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px;
-  background:linear-gradient(160deg,#0f2a4a 0%,#1b4374 100%);
-  font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
-  padding:24px;
+html{-webkit-text-size-adjust:100%}
+body{margin:0; font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,sans-serif;
+  font-size:1.2rem; line-height:1.55; color:var(--tinta); background:var(--blanco)}
+::selection{background:var(--tinta); color:var(--sol)}
+h1,h2{font-weight:800; line-height:1.05; letter-spacing:-.025em; margin:0; text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.6vw,3.5rem)}
+p{margin:0 0 .9em; max-width:62ch}
+a{color:inherit; text-underline-offset:4px; text-decoration-thickness:2px}
+img,svg{display:block; max-width:100%}
+:focus-visible{outline:4px solid #1767c9; outline-offset:3px}
+.ancho{max-width:1180px; margin:0 auto; padding:0 24px}
+
+.boton{display:inline-flex; align-items:center; justify-content:center; min-height:64px; padding:14px 32px;
+  border:3px solid var(--tinta); border-radius:8px; background:var(--tinta); color:var(--blanco);
+  font-family:inherit; font-weight:800; font-size:1.3rem; line-height:1.2; text-decoration:none; text-align:center; cursor:pointer}
+.boton:hover{background:#1d4e89; border-color:#1d4e89}
+
+.barra{background:var(--blanco); border-bottom:3px solid var(--tinta)}
+.barra .ancho{display:flex; justify-content:space-between; align-items:center; gap:16px; padding-top:10px; padding-bottom:10px}
+.marca{display:flex; align-items:center; gap:12px; text-decoration:none; font-weight:800; line-height:1.1}
+.marca__sello{width:54px; height:54px; overflow:hidden; position:relative; flex:none}
+.marca__sello img{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:122%; max-width:none}
+.marca small{display:block; font-weight:400; font-size:1rem}
+.barra .boton{min-height:52px; font-size:1.1rem; padding:8px 22px}
+
+.portada{background:var(--sol); overflow:hidden}
+.portada__texto{padding:56px 0 64px}
+.portada h1{font-size:clamp(2.7rem,6.4vw,5.4rem); line-height:.98; letter-spacing:-.035em}
+.subrayado{position:relative; white-space:nowrap; display:inline-block}
+.subrayado svg{position:absolute; left:-2%; bottom:-.13em; width:104%; height:.24em; overflow:visible}
+.subrayado path{fill:none; stroke:var(--blanco); stroke-width:9; stroke-linecap:round; stroke-dasharray:640; animation:trazo 1.1s .35s cubic-bezier(.16,1,.3,1) backwards}
+.subrayado span{position:relative; z-index:1}
+@keyframes trazo{from{stroke-dashoffset:640}to{stroke-dashoffset:0}}
+.portada__sub{font-size:1.6rem; line-height:1.4; margin:28px 0 0; max-width:30ch}
+
+
+.voces{padding:96px 0 40px}
+.voces figure{margin:0; padding:40px 0; border-top:3px solid var(--tinta); display:grid; grid-template-columns:minmax(0,1fr) 220px; gap:32px; align-items:end}
+.voces h2{margin-bottom:36px}
+.voces blockquote{margin:0; font-size:clamp(1.5rem,2.8vw,2.1rem); line-height:1.34; font-weight:600; max-width:30ch; letter-spacing:-.01em}
+.voces figcaption{font-weight:800; line-height:1.3}
+.voces figcaption span{display:block; font-weight:400; color:var(--gris); font-size:1.05rem}
+
+.cierre{background:var(--sol); padding:72px 0; text-align:center}
+.cierre h2{margin:0 auto 28px; max-width:18ch}
+.pie{background:var(--tinta); color:#d7e2f0; padding:56px 0 40px; font-size:1.05rem}
+.pie b{color:var(--blanco)}
+.pie nav{display:flex; flex-wrap:wrap; gap:14px 28px; margin:24px 0}
+.pie .legal{border-top:1px solid rgba(255,255,255,.3); padding-top:22px; font-size:1rem}
+.pie .legal p{max-width:90ch}
+
+@media (max-width:960px){
+  .portada .ancho{padding:0 18px}
+  .portada__texto{padding:32px 0 40px}
+  .portada__sub{font-size:1.35rem; margin-top:20px}
 }
-.tarjeta{
-  background:var(--crema); border-radius:20px; padding:44px 36px;
-  width:100%; max-width:480px; text-align:center; box-shadow:0 10px 34px rgba(0,0,0,.25);
-  border-top:7px solid var(--oro-claro);
+@media (max-width:700px){
+  .voces figure{grid-template-columns:1fr; gap:16px}
 }
-.testimonios{
-  background:var(--crema); border-radius:20px; padding:30px 32px;
-  width:100%; max-width:480px; box-shadow:0 10px 34px rgba(0,0,0,.25);
-}
-.testimonios h2{
-  margin:0 0 18px; text-align:center; color:var(--azul);
-  font-size:.9rem; letter-spacing:.14em; text-transform:uppercase;
-}
-.testimonios figure{margin:0}
-.testimonios figure + figure{margin-top:24px; padding-top:24px; border-top:1px solid #e2dbcc}
-.testimonios blockquote{margin:0; font-size:1.2rem; line-height:1.6; color:var(--texto)}
-.testimonios blockquote::before{
-  content:"\201C"; display:block; color:#b8860f;
-  font-size:3.6rem; line-height:.7; font-family:Georgia,serif; margin-bottom:6px;
-}
-.testimonios figcaption{margin-top:14px; color:var(--azul); font-weight:800; font-size:1.05rem}
-.testimonios figcaption span{display:block; color:var(--texto-suave); font-weight:400; font-size:.95rem}
-.marca{color:var(--azul); font-weight:800; font-size:.85rem; letter-spacing:.14em;
-  text-transform:uppercase; margin-bottom:18px}
-.check{
-  width:64px; height:64px; border-radius:50%; background:var(--verde); color:#fff;
-  display:grid; place-items:center; font-size:2rem; font-weight:900; margin:0 auto 20px;
-}
-h1{color:var(--azul); font-size:1.6rem; margin:0 0 12px; line-height:1.25}
-p{color:var(--texto-suave); font-size:1.08rem; line-height:1.6; margin:0 0 8px}
-a.volver{display:inline-block; margin-top:22px; color:var(--azul); font-weight:700; text-decoration:none}
-a.volver:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
 </style>
 </head>
 <body>
 
-<div class="tarjeta">
-  <div class="marca">Golden Benefits Insurance</div>
-  <div class="check" aria-hidden="true">✓</div>
-  <h1>Recibimos sus datos, gracias.</h1>
-  <p>Ernesto le va a llamar pronto, a la hora que usted eligió.</p>
-  <p>Si no reconoce el número cuando suene, conteste — es su llamada.</p>
-  <a class="volver" href="/">Volver al inicio</a>
-</div>
+<header class="barra">
+  <div class="ancho">
+    <a class="marca" href="/">
+      <span class="marca__sello"><img src="logo.png" alt=""></span>
+      <span>Golden Benefits<small>Insurance</small></span>
+    </a>
+  </div>
+</header>
 
-<!-- Testimonios — solo con palabras reales del cliente y su permiso por escrito.
-     Para agregar otro, copie un bloque <figure>…</figure> completo debajo del último.
-     Evite montos, nombres de planes o aseguradoras y condiciones de salud. -->
-<section class="testimonios" aria-labelledby="titulo-testimonios">
-  <h2 id="titulo-testimonios">Lo que dicen mis clientes</h2>
-  <figure>
-    <blockquote>
-      El Sr. Ernesto me ayudó desde el primer día a entender mis opciones con mi cobertura de
-      Medicare, todo ha sido muy claro y transparente para mí.
-    </blockquote>
-    <figcaption>Angela R., 67 años <span>Clienta de Golden Benefits</span></figcaption>
-  </figure>
-  <figure>
-    <blockquote>
-      Siempre he contado con Ernesto y su equipo, siempre ayudándome cuando tengo dudas.
-    </blockquote>
-    <figcaption>Teresa L., 65 años <span>Clienta de Golden Benefits</span></figcaption>
-  </figure>
-  <figure>
-    <blockquote>
-      Desde que cuento con el Sr. Ernesto el camino de cobertura de salud ha sido más fácil,
-      todo explicado al detalle.
-    </blockquote>
-    <figcaption>Roberto H., 69 años <span>Cliente de Golden Benefits</span></figcaption>
-  </figure>
+<main>
+<section class="portada">
+  <div class="ancho">
+    <div class="portada__texto">
+      <h1>Recibimos sus datos,
+        <span class="subrayado"><span>gracias.</span><svg viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true"><path d="M6 17 C 150 6, 420 4, 594 12"/></svg></span></h1>
+      <p class="portada__sub">Ernesto le va a llamar pronto, a la hora que usted eligió.</p>
+      <p class="portada__sub">Es posible que en su pantalla vea <b>Golden Benefits</b>. Si es así, conteste: es su llamada.</p>
+    </div>
+
+  </div>
 </section>
+
+<section class="voces">
+  <div class="ancho">
+    <h2>Lo que dicen mis clientes</h2>
+    <figure>
+      <blockquote>“El Sr. Ernesto me ayudó desde el primer día a entender mis opciones con mi cobertura de Medicare, todo ha sido muy claro y transparente para mí.”</blockquote>
+      <figcaption>Angela R., 67 años<span>Clienta de Golden Benefits</span></figcaption>
+    </figure>
+    <figure>
+      <blockquote>“Siempre he contado con Ernesto y su equipo, siempre ayudándome cuando tengo dudas.”</blockquote>
+      <figcaption>Teresa L., 65 años<span>Clienta de Golden Benefits</span></figcaption>
+    </figure>
+    <figure>
+      <blockquote>“Desde que cuento con el Sr. Ernesto el camino de cobertura de salud ha sido más fácil, todo explicado al detalle.”</blockquote>
+      <figcaption>Roberto H., 69 años<span>Cliente de Golden Benefits</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="ancho">
+    <h2>Mientras tanto, no tiene que hacer nada más</h2>
+    <a class="boton" href="/">Volver al inicio</a>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="ancho">
+    <p><b>Golden Benefits Insurance</b><br>Ernesto Sánchez · Licencia n.º 20161875<br>
+      <a href="mailto:ernestos@expertinsuranceteam.com">ernestos@expertinsuranceteam.com</a><br>Área de servicio: los 50 estados</p>
+    <nav>
+      <a href="/">Inicio</a>
+      <a href="https://es.medicare.gov" target="_blank" rel="noopener">Medicare.gov (en español)</a>
+      <a href="privacidad.html">Aviso de privacidad</a>
+    </nav>
+    <div class="legal">
+      <p>No estamos afiliados ni respaldados por el gobierno de los Estados Unidos ni por el programa federal Medicare. Esta es una solicitud de seguro. Un agente de seguros con licencia puede comunicarse con usted.</p>
+      <p>No ofrecemos todos los planes disponibles en su área. Cualquier información que le demos se limita a los planes que sí ofrecemos en su área. Para conocer todas sus opciones, comuníquese con Medicare.gov o llame al 1-800-MEDICARE (1-800-633-4227), TTY 1-877-486-2048, las 24 horas del día, los 7 días de la semana.</p>
+      <p>© <span id="anio">2026</span> Golden Benefits Insurance. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
 
 <!-- Meta Pixel — evento Lead. Se dispara aquí, después de que Formspree confirma
      el envío, para no perder el evento por la navegación fuera del sitio. -->
